@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA | Digital Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b0b12;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #10101a;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: #ddd;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background: radial-gradient(circle at center, #29204b, #0b0b12 65%);
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 75px);
+            max-width: 900px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaa;
+            font-size: 18px;
+            max-width: 600px;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #6d28d9;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 50px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #171723;
+            padding: 35px;
+            border-radius: 18px;
+            border: 1px solid #292938;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #8b5cf6;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #aaa;
+            line-height: 1.7;
+        }
+
+        .about {
+            text-align: center;
+            background: #12121c;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            color: #aaa;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        .contact p {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #10101a;
+            color: #777;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NEXORA.</div>
+
+        <nav>
+            <a href="#home">Početna</a>
+            <a href="#services">Usluge</a>
+            <a href="#about">O nama</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Ideje koje postaju <span>digitalna stvarnost.</span></h1>
+
+        <p>
+            Kreiramo moderne sajtove, digitalna iskustva
+            i kreativna rešenja koja izdvajaju vaš brend.
+        </p>
+
+        <a href="#services" class="btn">Istraži naše usluge</a>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Naše usluge</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <h3>🌐 Web dizajn</h3>
+                <p>
+                    Moderni i profesionalni sajtovi koji
+                    izgledaju odlično na svim uređajima.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Programiranje</h3>
+                <p>
+                    Razvijamo brze, funkcionalne i
+                    kvalitetne web aplikacije.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Marketing</h3>
+                <p>
+                    Pomažemo brendovima da postanu
+                    prepoznatljivi na internetu.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">Ko smo mi?</h2>
+
+        <p>
+            NEXORA je kreativni digitalni studio koji spaja
+            tehnologiju, dizajn i inovacije. Naš cilj je da
+            svaku ideju pretvorimo u jedinstveno digitalno
+            iskustvo.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="section-title">Hajde da sarađujemo!</h2>
+
+        <p>Imaš ideju? Voleli bismo da čujemo više o njoj.</p>
+
+        <a href="mailto:kontakt@nexora.rs" class="btn">
+            Kontaktiraj nas
+        </a>
+    </section>
+
+    <footer>
+        © 2026 NEXORA. Sva prava zadržana.
+    </footer>
+
+</body>
+</html>
